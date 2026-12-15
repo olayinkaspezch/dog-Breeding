@@ -85,6 +85,41 @@
             section { padding: 40px 20px; }
             .main-image { height: 250px; }
         }
+        /* === THOROUGH RESPONSIVE FIXES === */
+html { scroll-behavior: smooth; }
+section { scroll-margin-top: 140px; } /* Fixes header covering text on click */
+
+/* LAPTOPS & TABLETS */
+@media (max-width: 1024px) { 
+    .hero h1 { font-size: 38px; }
+    section { padding: 40px 25px; }
+}
+
+/* MOBILE PHONES */
+@media (max-width: 768px) { 
+    header { padding: 12px 15px; flex-direction: row; justify-content: space-between; align-items: center; }
+    .site-title { font-size: 16px; margin-left: 8px; }
+    .author { font-size: 11px; }
+    
+    nav { top: 85px; padding: 8px 0; }
+    nav ul { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; padding: 0 10px; } 
+    nav ul li { margin: 0 4px; flex-shrink: 0; }
+    nav ul li a { font-size: 13px; padding: 6px 10px; }
+    
+    .hero { height: 300px; padding: 20px; }
+    .hero h1 { font-size: 26px; }
+    .hero p { font-size: 14px; }
+    
+    section { padding: 30px 15px; }
+    section h2 { font-size: 24px; }
+    section h3 { font-size: 20px; }
+    
+    .main-image { height: auto; max-height: 250px; }
+    .breed-card img { height: 180px; }
+    
+    .contact-container { grid-template-columns: 1fr; }
+    .profile-picture { width: 150px; height: 150px; }
+}
     </style>
 </head>
 <body>
@@ -92,7 +127,7 @@
     <!-- HEADER -->
     <header>
         <div style="display: flex; align-items: center;">
-            <div class="logo-space">AMUND<br>OLAYINKA</div>
+           <img src="images/logo.png" alt="Logo" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; border: 2px solid #d4a373;">
             <div class="site-title">Dog Breeding <span>Project</span></div>
         </div>
         <div style="font-size: 14px;">By AMUND OLAYINKA IYIOLA</div>
